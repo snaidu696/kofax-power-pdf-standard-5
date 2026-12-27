@@ -62,3 +62,4 @@ Turn on the automatic OCR setting for scanned documents from day one. It saves a
 Kofax and Power PDF are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:0484395f21 -->
+
